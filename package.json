@@ -1,0 +1,13 @@
+{
+  "name": "church-admin-pin-api",
+  "version": "1.0.0",
+  "description": "Pin verification API for church admin",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  }
+}
